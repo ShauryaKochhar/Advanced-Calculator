@@ -1,6 +1,15 @@
 # Advanced-Calculator
-This is an advanced calculator programmed in 'C' programming language to perform advanced mathematical operations such as power (^), square root (√x), trigonometric functions (sinx, cosx), factorial (!) and absolute value of a number. It can also be used for calculating simple and compound interest and also for temperature conversions. 
-<br> 
-The key cocepts used in this code are - Switches, conditional statements, loops and operator arithmetic. 
-<br>
-Author - Shaurya Kochhar 
+This program is an advanced calculator built in C that performs a wide range of mathematical operations beyond basic arithmetic. It supports: <br> 
+Power (^) and Square Root (√x) <br>
+Trigonometric functions: sin(x), cos(x) <br>
+Factorial (!) and Absolute value of a number <br>
+Financial calculations: Simple and Compound Interest <br>
+Temperature conversions (Celsius, Kelvin, Fahrenheit) <br> <br>
+
+Key programming concepts used: <br>
+Switch-case statements <br>
+Conditional statements (if-else) <br>
+Loops (for) <br>
+Arithmetic and logical operators <br>
+Author - Shaurya Kochhhar 
+
